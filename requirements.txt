@@ -1,0 +1,18 @@
+# Core dependencies
+requests>=2.25.0
+beautifulsoup4>=4.9.0
+openai>=1.0.0
+python-dotenv>=0.19.0
+
+# Selenium for JavaScript-heavy sites
+selenium>=4.0.0
+webdriver-manager>=3.8.0
+
+# Jupyter for running notebooks
+jupyterlab>=4.0.0
+
+# Testing framework
+pytest>=7.0.0
+
+# Additional utilities
+tqdm>=4.64.0
